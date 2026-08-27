@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title data-en="Georgian Kebab | Czestochowa">Kebab Gruziński | Częstochowa</title>
+
+    <meta
+        name="description"
+        content="Kebab Gruziński w Częstochowie. Pita, bułka, lawasz, box, kapsalon, falafel, frytki i prawdziwe gruzińskie smaki."
+    >
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         NAWIGACJA
+    ====================================================== -->
+
+    <header class="header">
+        <div class="container header-container">
+            <!-- Logo -->
+            <a href="#start" class="logo">
+                KEBAB<br>
+                <span>GRUZIŃSKI</span>
+            </a>
+
+            <!-- Standardowa nawigacja (widoczna tylko na PC) -->
+            <nav class="navigation">
+                <a href="#menu" data-en="MENU">MENU</a>
+                <a href="#opinie" data-en="REVIEWS">OPINIE</a>
+                <a href="#lokalizacja" data-en="LOCATION">LOKALIZACJA</a>
+                <a href="#zamow" data-en="ORDER">ZAMÓW</a>
+            </nav>
+
+            <!-- Przyciski z prawej (widoczne tylko na PC) -->
+            <div class="header-actions-desktop" style="display: flex; gap: 10px; align-items: center;">
+                <button id="lang-switch" class="header-phone" style="cursor: pointer; background: transparent; border: 1px solid rgba(255,255,255,0.2);">EN</button>
+                <a href="tel:+48667588621" class="header-phone" data-en="CALL">ZADZWOŃ</a>
+            </div>
+
+            <!-- Przycisk Hamburgera (widoczny tylko na węższych ekranach) -->
+            <button class="mobile-menu-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <!-- Rozwijane menu mobilne -->
+        <div class="mobile-menu-dropdown">
+            <a href="#menu" data-en="MENU">MENU</a>
+            <a href="#opinie" data-en="REVIEWS">OPINIE</a>
+            <a href="#lokalizacja" data-en="LOCATION">LOKALIZACJA</a>
+            <a href="#zamow" data-en="ORDER">ZAMÓW</a>
+            <div class="mobile-menu-actions" style="display: flex; gap: 10px; margin-top: 15px; width: 100%;">
+                <button id="lang-switch-mob" class="header-phone" style="cursor: pointer; background: transparent; border: 1px solid rgba(255,255,255,0.2); flex: 1; text-align: center;">EN</button>
+                <a href="tel:+48667588621" class="header-phone" data-en="CALL" style="flex: 1; text-align: center;">ZADZWOŃ</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- =====================================================
+             HERO / STRONA TYTUŁOWA
+        ====================================================== -->
+
+        <section id="start" class="hero">
+
+            <div class="hero-background"></div>
+
+            <div class="container hero-content">
+
+                <p class="hero-small-title" data-en="REAL GEORGIAN TASTE">
+                    PRAWDZIWY GRUZIŃSKI SMAK
+                </p>
+
+                <h1 style="color: #fff; font-family: 'Anton', Impact, sans-serif; text-transform: uppercase;">
+                    <span style="display: block; transform: translateX(0px);" data-en-line1="MEAT,">MIĘSO,</span>
+                    <span style="display: block; transform: translateX(35px); margin-top: 5px;" data-en-line2="DOES">ROBI</span>
+                    <span style="display: block; transform: translateX(-15px); margin-top: 5px;" data-en-line3="THE JOB.">ROBOTĘ.</span>
+                </h1>
+
+                <p class="hero-description" data-en="Juicy meat, fresh additions and Georgian character. No complications. Just a proper kebab.">
+                    Soczyste mięso, świeże dodatki i gruziński charakter.
+                    Bez kombinowania. Po prostu porządny kebab.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#menu" class="button button-primary" data-en="SEE MENU">
+                        ZOBACZ MENU
+                    </a>
+
+                    <a href="#zamow" class="button button-secondary" data-en="ORDER ONLINE">
+                        ZAMÓW ONLINE
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================================
+             SLOGAN / INFORMACJA
+        ====================================================== -->
+
+        <section class="slogan-section" style="background-color: #f9f9f9; padding: 70px 0; border-top: 1px solid #eaeaea; border-bottom: 1px solid #eaeaea;">
+            
+            <div class="container">
+
+                <div style="text-align: center; max-width: 700px; margin: 0 auto 50px auto;">
+                    <div style="display: inline-block; background: rgba(255, 59, 48, 0.1); color: var(--red, #ff3b30); padding: 6px 16px; border-radius: 50px; font-weight: 700; font-size: 0.8rem; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 15px;" data-en="Why us?">
+                        Dlaczego my?
+                    </div>
+                    <h2 style="font-family: 'Anton', Impact, sans-serif; font-size: clamp(2rem, 4vw, 3rem); text-transform: uppercase; line-height: 1.1; color: #111111; margin-bottom: 15px;">
+                        <span data-en="Real taste.">Prawdziwy smak.</span><br>
+                        <span style="color: var(--red, #ff3b30);" data-en="No shortcuts.">Żadnych półśrodków.</span>
+                    </h2>
+                    <p style="color: #666666; font-size: 1.05rem;" data-en="Choosing Georgian Kebab in Czestochowa, you choose quality you can taste in every bite.">
+                        Wybierając Kebab Gruziński w Częstochowie, stawiasz na jakość, którą czuć w każdym kęsie.
+                    </p>
+                </div>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 25px;">
+
+                    <div style="background: #ffffff; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.03); border-bottom: 3px solid var(--red, #ff3b30);">
+                        <div style="font-size: 1.8rem; margin-bottom: 15px;">🥩</div>
+                        <h3 style="font-size: 1.2rem; font-weight: 700; color: #111; margin-bottom: 10px; font-family: 'Montserrat', sans-serif;" data-en="Craft Meat">Kraftowe Mięso</h3>
+                        <p style="color: #555; font-size: 0.95rem; line-height: 1.5;" data-en="No industrial rotating cones. Juicy chicken and pork seasoned in Georgian style.">Żadnych przemysłowych kul mocy. Soczysty kurczak i wieprzowina doprawione po gruzińsku.</p>
+                    </div>
+
+                    <div style="background: #ffffff; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.03); border-bottom: 3px solid var(--red, #ff3b30);">
+                        <div style="font-size: 1.8rem; margin-bottom: 15px;">🔥</div>
+                        <h3 style="font-size: 1.2rem; font-weight: 700; color: #111; margin-bottom: 10px; font-family: 'Montserrat', sans-serif;" data-en="Original Bread">Oryginalne Pieczywo</h3>
+                        <p style="color: #555; font-size: 0.95rem; line-height: 1.5;" data-en="Real Georgian lavash, crispy pita and unique black lavash baked on site.">Prawdziwy gruziński lawasz, chrupiąca pita i unikalny czarny lawasz wypiekane na miejscu.</p>
+                    </div>
+
+                    <div style="background: #ffffff; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.03); border-bottom: 3px solid var(--red, #ff3b30);">
+                        <div style="font-size: 1.8rem; margin-bottom: 15px;">🌿</div>
+                        <h3 style="font-size: 1.2rem; font-weight: 700; color: #111; margin-bottom: 10px; font-family: 'Montserrat', sans-serif;" data-en="Signature Sauces">Autorskie Sosy</h3>
+                        <p style="color: #555; font-size: 0.95rem; line-height: 1.5;" data-en="Naturally strong garlic and spicy sauces that perfectly complement the whole, not overpower it.">Naturalnie mocne sosy czosnkowe i pikantne, które idealnie dopełniają całość, a nie ją tłumią.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================================
+             MENU
+        ====================================================== -->
+
+        <section id="menu" class="menu-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="section-label" data-en="MENU">
+                        MENU
+                    </p>
+
+                    <h2>
+                        <span data-en="CHOOSE YOUR">WYBIERZ SWÓJ</span><br>
+                        <span data-en="FAVORITE SET."><span>ULUBIONY ZESTAW.</span></span>
+                    </h2>
+
+                    <div class="sizes">
+                        <span data-en="SMALL 140G">MAŁY 140G</span>
+                        <span data-en="MEDIUM 170G">ŚREDNI 170G</span>
+                        <span data-en="LARGE 190G">DUŻY 190G</span>
+                        <span data-en="SIGNATURE 240G">FIRMOWY 240G</span>
+                    </div>
+
+                </div>
+
+                <!-- SYSTEM FILTROWANIA MENU -->
+                <div class="menu-filters">
+                    <button class="filter-btn active" data-filter="all" data-en="ALL">WSZYSTKO</button>
+                    <button class="filter-btn" data-filter="wraps" data-en="WRAPS & BUNS">WRAPY I BUŁKI</button>
+                    <button class="filter-btn" data-filter="plates" data-en="BOXES / DISHES">BOXY / DANIA</button>
+                    <button class="filter-btn" data-filter="specials" data-en="NEW PRODUCTS">NOWOŚCI</button>
+                    <button class="filter-btn" data-filter="extras" data-en="EXTRAS & DRINKS">DODATKI I NAPOJE</button>
+                </div>
+
+                <div class="menu-grid">
+
+                    <article class="menu-category" data-category="wraps">
+                        <div class="menu-category-header">
+                            <span class="menu-number">01</span>
+                            <div>
+                                <h3>PITA</h3>
+                                <p data-en="Choose your meat">Wybierz swoje mięso</p>
+                            </div>
+                        </div>
+                        <div class="menu-items">
+                            <div class="menu-item">
+                                <span data-en="Chicken">Kurczak</span>
+                                <div class="prices"><span>19 zł</span><span>23 zł</span><span>29 zł</span><span>37 zł</span></div>
+                            </div>
+                            <div class="menu-item">
+                                <span data-en="Pork">Wieprzowina</span>
+                                <div class="prices"><span>20 zł</span><span>25 zł</span><span>28 zł</span><span>40 zł</span></div>
+                            </div>
+                            <div class="menu-item">
+                                <span data-en="Mixed">Mieszane</span>
+                                <div class="prices"><span>20 zł</span><span>25 zł</span><span>28 zł</span><span>40 zł</span></div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-category" data-category="wraps">
+                        <div class="menu-category-header">
+                            <span class="menu-number">02</span>
+                            <div>
+                                <h3 data-en="BUN">BUŁKA</h3>
+                                <p data-en="Classic kebab in a crispy bun">Klasyczny kebab w chrupiącej bułce</p>
+                            </div>
+                        </div>
+                        <div class="menu-items">
+                            <div class="menu-item"><span data-en="Chicken">Kurczak</span><strong>28 zł</strong></div>
+                            <div class="menu-item"><span data-en="Pork">Wieprzowina</span><strong>30 zł</strong></div>
+                            <div class="menu-item"><span data-en="Mixed">Mieszane</span><strong>30 zł</strong></div>
+                        </div>
+                    </article>
+
+                    <article class="menu-category" data-category="wraps">
+                        <div class="menu-category-header">
+                            <span class="menu-number">03</span>
+                            <div>
+                                <h3 data-en="LAVASH">LAWASZ</h3>
+                                <p data-en="Georgian classic">Gruziński klasyk</p>
+                            </div>
+                        </div>
+                        <div class="menu-items">
+                            <div class="menu-item"><span data-en="Chicken">Kurczak</span><div class="prices"><span>24 zł</span><span>27 zł</span><span>29 zł</span><span>39 zł</span></div></div>
+                            <div class="menu-item"><span data-en="Pork">Wieprzowina</span><div class="prices"><span>25 zł</span><span>28 zł</span><span>30 zł</span><span>42 zł</span></div></div>
+                            <div class="menu-item"><span data-en="Mixed">Mieszane</span><div class="prices"><span>25 zł</span><span>28 zł</span><span>30 zł</span><span>42 zł</span></div></div>
+                        </div>
+                    </article>
+
+                    <article class="menu-category" data-category="plates">
+                        <div class="menu-category-header">
+                            <span class="menu-number">04</span>
+                            <div>
+                                <h3 data-en="BOX">BOX</h3>
+                                <p data-en="Meat, additions and sauce">Mięso, dodatki i sos</p>
+                            </div>
+                        </div>
+                        <div class="menu-items">
+                            <div class="menu-item"><span data-en="Chicken">Kurczak</span><strong>28 zł</strong></div>
+                            <div class="menu-item"><span data-en="Pork">Wieprzowina</span><strong>30 zł</strong></div>
+                            <div class="menu-item"><span data-en="Mixed">Mieszane</span><strong>30 zł</strong></div>
+                        </div>
+                    </article>
+
+                    <article class="menu-category" data-category="wraps">
+                        <div class="menu-category-header">
+                            <span class="menu-number">05</span>
+                            <div>
+                                <h3 data-en="KEBAB ROLLER">KEBAB ROLLER</h3>
+                                <p>240g</p>
+                            </div>
+                        </div>
+                        <div class="menu-items">
+                            <div class="menu-item"><span data-en="Chicken">Kurczak</span><strong>33 zł</strong></div>
+                            <div class="menu-item"><span data-en="Pork">Wieprzowina</span><strong>35 zł</strong></div>
+                            <div class="menu-item"><span data-en="Mixed">Mieszane</span><strong>35 zł</strong></div>
+                        </div>
+                    </article>
+
+                    <article class="menu-category" data-category="plates">
+                        <div class="menu-category-header">
+                            <span class="menu-number">06</span>
+                            <div>
+                                <h3 data-en="KAPSALON">KAPSALON</h3>
+                                <p>220g</p>
+                            </div>
+                        </div>
+                        <div class="menu-items">
+                            <div class="menu-item"><span data-en="Chicken">Kurczak</span><strong>33 zł</strong></div>
+                            <div class="menu-item"><span data-en="Pork">Wieprzowina</span><strong>35 zł</strong></div>
+                            <div class="menu-item"><span data-en="Mixed">Mieszane</span><strong>35 zł</strong></div>
+                        </div>
+                    </article>
+
+                    <article class="menu-category featured-menu" data-category="wraps">
+                        <div class="menu-category-header">
+                            <span class="menu-number">07</span>
+                            <div>
+                                <h3 data-en="AMERICAN LAVASH">AMERYKAŃSKI LAWASZ</h3>
+                                <p data-en="Large, substantial and full of meat">Duży, konkretny i pełen mięsa</p>
+                            </div>
+                        </div>
+                        <div class="menu-items">
+                            <div class="menu-item"><span data-en="Chicken">Kurczak</span><div class="prices"><span>26 zł</span><span>28 zł</span><span>31 zł</span></div></div>
+                            <div class="menu-item"><span data-en="Pork">Wieprzowina</span><div class="prices"><span>27 zł</span><span>29 zł</span><span>32 zł</span></div></div>
+                            <div class="menu-item"><span data-en="Mixed">Mieszane</span><div class="prices"><span>27 zł</span><span>29 zł</span><span>32 zł</span></div></div>
+                        </div>
+                    </article>
+
+                    <article class="menu-category" data-category="wraps">
+                        <div class="menu-category-header">
+                            <span class="menu-number">08</span>
+                            <div>
+                                <h3 data-en="FALAFEL">FALAFEL</h3>
+                                <p data-en="Regular">Zwykły</p>
+                            </div>
+                        </div>
+                        <div class="menu-items">
+                            <div class="menu-item"><span data-en="Regular falafel">Falafel zwykły</span><strong>18 zł / 20 zł / 25 zł</strong></div>
+                        </div>
+                    </article>
+
+                    <article class="menu-category" data-category="extras">
+                        <div class="menu-category-header">
+                            <span class="menu-number">09</span>
+                            <div>
+                                <h3 data-en="FRIES">FRYTKI</h3>
+                                <p data-en="Perfect for kebab">Idealne do kebaba</p>
+                            </div>
+                        </div>
+                        <div class="menu-items">
+                            <div class="menu-item"><span data-en="Baked with cheese">Zapiekane z serem</span><strong>24 zł</strong></div>
+                            <div class="menu-item"><span data-en="Regular">Zwykłe</span><strong>12 zł</strong></div>
+                        </div>
+                    </article>
+
+                    <article class="menu-category" data-category="extras">
+                        <div class="menu-category-header">
+                            <span class="menu-number">10</span>
+                            <div>
+                                <h3 data-en="POTATOES">ZIEMNIAKI</h3>
+                                <p data-en="Roasted · Georgian spices">Opiekane · gruzińskie przyprawy</p>
+                            </div>
+                        </div>
+                        <div class="menu-items">
+                            <div class="menu-item"><span data-en="Roasted potatoes">Ziemniaki opiekane</span><strong>15 zł</strong></div>
+                        </div>
+                    </article>
+
+                    <div class="menu-special" data-category="specials">
+                        <p class="section-label" data-en="NEW">NOWOŚĆ</p>
+                        <h3 data-en="BLACK LAVASH">CZARNY LAWASZ</h3>
+                        <div class="menu-items">
+                            <div class="menu-item"><span data-en="Chicken">Kurczak</span><div class="prices"><span>27 zł</span><span>32 zł</span></div></div>
+                            <div class="menu-item"><span data-en="Pork">Wieprzowina</span><div class="prices"><span>28 zł</span><span>33 zł</span></div></div>
+                            <div class="menu-item"><span data-en="Mixed">Mieszane</span><div class="prices"><span>28 zł</span><span>33 zł</span></div></div>
+                        </div>
+                    </div>
+
+                    <div class="menu-special" data-category="specials">
+                        <p class="section-label" data-en="NEW">NOWOŚĆ</p>
+                        <h3>LAKHMAJUN</h3>
+                        <div class="menu-items">
+                            <div class="menu-item"><span data-en="Chicken">Kurczak</span><div class="prices"><span>38 zł</span></div></div>
+                            <div class="menu-item"><span data-en="Pork">Wieprzowina</span><div class="prices"><span>42 zł</span></div></div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="menu-extras" data-category="extras">
+
+                    <div class="extra-column">
+                        <h3 data-en="SAUCES">SOSY</h3>
+                        <p class="extra-subtitle" data-en="GARLIC <span>|</span> SPICY">
+                            CZOSNKOWY <span>|</span> PIKANTNY
+                        </p>
+                    </div>
+
+                    <div class="extra-column">
+                        <h3 data-en="DRINKS">NAPOJE</h3>
+                        <div class="extra-item"><span data-en="Ayran 300 ml">Ayran 300 ml</span><strong>7 zł</strong></div>
+                        <div class="extra-item"><span data-en="Water">Woda</span><strong>5 zł</strong></div>
+                        <div class="extra-item"><span>Coca-Cola / Sprite / Fanta</span><strong>9 zł</strong></div>
+                        <div class="extra-item"><span data-en="Energy drink">Napój energetyczny</span><strong>5 zł</strong></div>
+                        <div class="extra-item"><span data-en="Georgian lemonade">Gruzińska lemoniada</span><strong>10 zł</strong></div>
+                        <div class="extra-item"><span data-en="Borjomi water">Woda Borjomi</span><strong>10 zł</strong></div>
+                    </div>
+
+                    <div class="extra-column">
+                        <h3 data-en="EXTRAS">DODATKI</h3>
+                        <div class="extra-item"><span data-en="Cheese">Ser</span><strong>4 zł</strong></div>
+                        <div class="extra-item"><span data-en="Fries">Frytki</span><strong>4 zł</strong></div>
+                        <div class="extra-item"><span data-en="Takeaway packaging">Opakowanie na wynos</span><strong>2 zł</strong></div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================================
+             OPINIE
+        ====================================================== -->
+
+        <section id="opinie" class="reviews-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="section-label" data-en="WHAT CUSTOMERS SAY?">
+                        CO MÓWIĄ KLIENCI?
+                    </p>
+
+                    <h2>
+                        <span data-en="GOOD KEBAB">DOBRY KEBAB</span><br>
+                        <span data-en="DEFENDS ITSELF."><span>BRONI SIĘ SAM.</span></span>
+                    </h2>
+
+                </div>
+
+
+                <div class="rating">
+
+                    <div class="rating-number" style="color: var(--red);">
+                        4.8
+                    </div>
+
+                    <div class="rating-stars">
+                        ★★★★★
+                    </div>
+
+                    <p data-en="Based on Google reviews">
+                        Na podstawie opinii z Google
+                    </p>
+
+                </div>
+
+                <div class="reviews-grid">
+
+                    <a href="https://maps.app.goo.gl/6kLGfhtxTYMwxyUXA" target="_blank" rel="noopener noreferrer" class="review-card">
+                        <div>
+                            <div class="review-stars">★★★★★</div>
+                            <p class="review-text" data-en="&quot;You can't call a kebab 'healthy food' but you can feel that this kebab from Georgian Kebab has quality ingredients. The meat is not a regular rotating cone, you can feel it's craft meat. Nice meat-to-vegetables proportions. They don't spare the sauce, and the spicy one doesn't burn twice, just pleasantly warm.&quot;">
+                                "Kebaba nie można nazwać „zdrowym jedzeniem” aczkolwiek ten kebab z Kebab Gruziński czuć, że ma jakościowe składniki. Mięso to nie zwykła kula mocy, tylko czuć że kraftowe. Fajne proporcje mięsa do warzyw. Sosu nie żałują, a ostry nie pali dwa razy tylko taki po prostu przyjemny."
+                            </p>
+                        </div>
+                        <span class="review-author">— Dominik</span>
+                    </a>
+
+                    <a href="https://share.google/YOPE2BXxvsmKOfuzN" target="_blank" rel="noopener noreferrer" class="review-card">
+                        <div>
+                            <div class="review-stars">★★★★★</div>
+                            <p class="review-text" data-en="&quot;Kebab very, very good, fresh, juicy meat, excellent combination with vegetables. Very good sauce composition and everything comes together into one delicious whole. I warmly recommend and greetings from Puławy to the very nice man making kebabs.&quot;">
+                                "Kebab bardzo ale to bardzo dobry świerze soczyste mieso znakomite połączenie z warzywami. Bardzo dobra kompozycja sosów i wszystko składa sie w jedną pyszną całość. Polecam gorąco i pozdrawiamy z Puław przemiłego Pana robiącego kebaby."
+                            </p>
+                        </div>
+                        <span class="review-author">— Jerry</span>
+                    </a>
+
+                    <a href="https://share.google/dRl1VXc6qKYDy5iD8" target="_blank" rel="noopener noreferrer" class="review-card">
+                        <div>
+                            <div class="review-stars">★★★★★</div>
+                            <p class="review-text" data-en="&quot;Unnoticeable pavilion from the street side on Czerwony Square. Aromatic, fresh food from taste, not marketing. Tastes really good. Naturally strong sauces. Black black lavash is something original. Nice service, I recommend.&quot;">
+                                "Niepozorny pawilon od strony ulicy na placu czerwonym. Jedzenie aromatyczne świeże ze smaku nie z marketingu. Smakuje zajedobrze. Naturalnie mocne sosy. Czarny lawasz jest czymś oryginalnym. Miła obsluga Polecam."
+                            </p>
+                        </div>
+                        <span class="review-author">— Marcin</span>
+                    </a>
+
+                </div>
+
+                <div class="reviews-footer-link">
+                    <a
+                        href="https://www.google.com/maps/place/Kebab+GRUZI%C5%83SKI/@50.8100562,19.1146801,17z/data=!4m8!3m7!1s0x4710b500653b2cd3:0xdc3c150cf806e7db!8m2!3d50.8100528!4d19.117255!9m1!1b1!16s%2Fg%2F11yf7vwvpg?hl=pl&entry=ttu&g_ep=EgoyMDI2MDgxOS4wIKXMDSoASAFQAw%3D%3D"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="button button-primary"
+                        data-en="SEE ALL REVIEWS ON GOOGLE"
+                    >
+                        ZOBACZ WSZYSTKIE OPINIE W GOOGLE
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================================
+             ZAMÓW ONLINE
+        ====================================================== -->
+
+        <section id="zamow" class="order-section">
+
+            <div class="container">
+
+                <p class="section-label" data-en="HUNGRY?">
+                    MASZ OCHOTĘ?
+                </p>
+
+                <h2>
+                    <span data-en="ORDER">ZAMÓW</span><br>
+                    <span data-en="BEFORE YOU GET HUNGRY."><span>ZANIM ZGŁODNIEJESZ.</span></span>
+                </h2>
+
+                <p class="order-description" data-en="Order online and pick up your kebab just the way you like it.">
+                    Zamów online i odbierz swój kebab tak,
+                    jak lubisz.
+                </p>
+
+
+                <div class="order-buttons">
+
+                    <a
+                        href="https://www.pyszne.pl/menu/gruzinski-rollo"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="order-button pyszne"
+                        data-en="ORDER BY PYSZNE.PL"
+                    >
+                        ZAMÓW PRZEZ PYSZNE.PL
+                    </a>
+
+                    <a
+                        href="https://wolt.com/pl/pol/czestochowa/restaurant/gruzinski-kebab"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="order-button wolt"
+                        data-en="ORDER BY WOLT"
+                    >
+                        ZAMÓW PRZEZ WOLT
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================================
+             LOKALIZACJA
+        ====================================================== -->
+
+        <section id="lokalizacja" class="location-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="section-label" data-en="WHERE TO FIND US?">
+                        GDZIE NAS ZNAJDZIESZ?
+                    </p>
+
+                    <h2>
+                        <span data-en="DROP BY FOR">WPADAJ NA</span><br>
+                        <span data-en="A KEBAB."><span>KEBABA.</span></span>
+                    </h2>
+
+                </div>
+
+
+                <div class="location-content">
+
+                    <div class="location-info">
+
+                        <h3 data-en="GEORGIAN KEBAB">
+                            KEBAB GRUZIŃSKI
+                        </h3>
+
+                        <p class="address">
+                            Aleja Wolności 12/lok. 27<br>
+                            42-217 Częstochowa
+                        </p>
+
+                        <p data-en="Drop by in person or order delivery.">
+                            Wpadnij do nas na miejscu
+                            albo zamów z dostawą.
+                        </p>
+
+
+                        <a
+                            href="https://share.google/Q09XlC5A4aK7GBTIq"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="button button-primary"
+                            data-en="OPEN IN GOOGLE MAPS"
+                        >
+                            OTWÓRZ W GOOGLE MAPS
+                        </a>
+
+                    </div>
+
+                   <div class="map-container">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2540.5!2d19.117255!3d50.8100528!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4710b500653b2cd3%3A0xdc3c150cf806e7db!2sKebab%20GRUZI%C5%83SKI!5e0!3m2!1spl!2spl!4v1700000000000!5m2!1spl!2spl"
+                            width="100%"
+                            height="450"
+                            style="border:0;"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Lokalizacja Kebab Gruziński w Częstochowie"
+                        ></iframe>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================================
+             KONTAKT
+        ====================================================== -->
+
+        <section class="contact-section">
+
+            <div class="container">
+
+                <div class="contact-item">
+
+                    <span data-en="ADDRESS">ADRES</span>
+
+                    <strong>
+                        Aleja Wolności 12/lok. 27<br>
+                        Częstochowa
+                    </strong>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <span data-en="ORDERS">ZAMÓWIENIA</span>
+
+                    <strong>
+                        PYSZNE.PL / WOLT
+                    </strong>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <span>FACEBOOK</span>
+
+                    <strong>
+                        @kebab.gruzinski.2025
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- =====================================================
+         STOPKA
+    ====================================================== -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-logo">
+                KEBAB GRUZIŃSKI
+            </div>
+
+            <p data-en="Real Georgian taste in Czestochowa.">
+                Prawdziwy gruziński smak w Częstochowie.
+            </p>
+
+            <p class="copyright" data-en="© 2026 Georgian Kebab. All rights reserved.">
+                © 2026 Kebab Gruziński. Wszystkie prawa zastrzeżone.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- Skrypt obsługujący tłumaczenia oraz poprawne filtrowanie menu i sekcji dodatków -->
+    <script>
+        // --- 1. OBSŁUGA TŁUMACZEŃ (dla PC i Menu Mobilnego) ---
+        let currentLang = 'pl';
+
+        const executeLanguageSwitch = () => {
+            currentLang = currentLang === 'pl' ? 'en' : 'pl';
+            
+            // Synchronizacja tekstów na obu przyciskach języka (PC i Mobile)
+            const pcBtn = document.getElementById('lang-switch');
+            const mobBtn = document.getElementById('lang-switch-mob');
+            const targetText = currentLang === 'pl' ? 'EN' : 'PL';
+            
+            if (pcBtn) pcBtn.textContent = targetText;
+            if (mobBtn) mobBtn.textContent = targetText;
+
+            // Tytuł strony
+            const titleEl = document.querySelector('title');
+            if (titleEl && titleEl.hasAttribute('data-en')) {
+                if (currentLang === 'en') {
+                    titleEl.setAttribute('data-pl-text', titleEl.textContent);
+                    titleEl.textContent = titleEl.getAttribute('data-en');
+                } else {
+                    titleEl.textContent = titleEl.getAttribute('data-pl-text');
+                }
+            }
+
+            // Wszystkie elementy z atrybutem data-en
+            document.querySelectorAll('[data-en]').forEach(el => {
+                if (currentLang === 'en') {
+                    el.setAttribute('data-pl-text', el.innerHTML);
+                    el.innerHTML = el.getAttribute('data-en');
+                } else {
+                    if (el.hasAttribute('data-pl-text')) {
+                        el.innerHTML = el.getAttribute('data-pl-text');
+                    }
+                }
+            });
+
+            // Obsługa specjalna dla linii w nagłówku hero (h1)
+            const line1 = document.querySelector('[data-en-line1]');
+            const line2 = document.querySelector('[data-en-line2]');
+            const line3 = document.querySelector('[data-en-line3]');
+            
+            if (line1 && line2 && line3) {
+                if (currentLang === 'en') {
+                    if(!line1.hasAttribute('data-pl-l1')) {
+                        line1.setAttribute('data-pl-l1', line1.textContent);
+                        line2.setAttribute('data-pl-l2', line2.textContent);
+                        line3.setAttribute('data-pl-l3', line3.textContent);
+                    }
+                    line1.textContent = line1.getAttribute('data-en-line1');
+                    line2.textContent = line2.getAttribute('data-en-line2');
+                    line3.textContent = line3.getAttribute('data-en-line3');
+                } else {
+                    line1.textContent = line1.getAttribute('data-pl-l1');
+                    line2.textContent = line2.getAttribute('data-pl-l2');
+                    line3.textContent = line3.getAttribute('data-pl-l3');
+                }
+            }
+        };
+
+        // Podpięcie zdarzenia kliknięcia pod oba przyciski języka
+        const pcLangBtn = document.getElementById('lang-switch');
+        const mobLangBtn = document.getElementById('lang-switch-mob');
+
+        if (pcLangBtn) pcLangBtn.addEventListener('click', executeLanguageSwitch);
+        if (mobLangBtn) mobLangBtn.addEventListener('click', executeLanguageSwitch);
+
+
+        // --- 2. OBSŁUGA FILTROWANIA MENU ---
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const menuItems = document.querySelectorAll('.menu-grid > .menu-category, .menu-grid > .menu-special');
+        const menuExtras = document.querySelector('.menu-extras'); // Dolna sekcja z sosami, napojami i dodatkami
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Usuwamy klasę active ze wszystkich przycisków i dodajemy do klikniętego
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+
+                const filterValue = button.getAttribute('data-filter');
+
+                // Filtrowanie głównych elementów menu w siatce
+                menuItems.forEach(item => {
+                    const itemCategory = item.getAttribute('data-category');
+
+                    if (filterValue === 'all' || itemCategory === filterValue) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+
+                // Kontrola widoczności sekcji sosów/napojów/dodatków (.menu-extras)
+                if (menuExtras) {
+                    if (filterValue === 'all' || filterValue === 'extras') {
+                        menuExtras.style.display = 'grid'; // lub 'flex' / 'block' w zależności od Twojego CSS
+                    } else {
+                        menuExtras.style.display = 'none';
+                    }
+                }
+            });
+        });
+
+        document.addEventListener("DOMContentLoaded", function() {
+            const nav = document.querySelector('.navigation');
+            if (nav) {
+                nav.style.setProperty('display', 'flex', 'important');
+            }
+        });
+
+        // --- 3. OBSŁUGA MENU MOBILNEGO (HAMBURGER) ---
+        const hamburgerBtn = document.querySelector('.mobile-menu-toggle');
+        const headerEl = document.querySelector('.header');
+
+        if (hamburgerBtn && headerEl) {
+            hamburgerBtn.addEventListener('click', () => {
+                headerEl.classList.toggle('active');
+            });
+
+            // Zamknij menu po kliknięciu w dowolny link w rozwijanym menu
+            const mobileLinks = document.querySelectorAll('.mobile-menu-dropdown a');
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    headerEl.classList.remove('active');
+                });
+            });
+        }
+    </script>
+</body>
+</html>
